@@ -2,21 +2,28 @@
 <ConfigDumpInfo xmlns="http://v8.1c.ru/8.3/xcf/dumpinfo" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" format="Hierarchical" version="2.20">
 	<ConfigVersions>
 		<Metadata name="Catalog.ВидыДокументов" id="206395ce-8017-4844-b149-58f821bc7bf4" configVersion="5152cbc97801254c89df54dfc1f41abd00000000"/>
+		<Metadata name="Catalog.ДескрипторыДоступа" id="2e506e0f-e673-4205-980b-11bbfe112752" configVersion="99cc79f071d81040ab180416a0bacc4e00000000"/>
 		<Metadata name="Catalog.Пользователи" id="edfc70c2-c276-4fd2-9aa7-da5a7fba6381" configVersion="1db5e0a3bb06794ebc72ec175d07f20600000000"/>
-		<Metadata name="Configuration.Конфигурация" id="3b1403ff-78ba-491d-b663-fb25aeeb0f97" configVersion="1f52250ef821df4cb638a5b9c22e0b5300000000"/>
+		<Metadata name="Configuration.Конфигурация" id="3b1403ff-78ba-491d-b663-fb25aeeb0f97" configVersion="9571bc77d904cc44913848e24dabf2eb00000000"/>
 		<Metadata name="Configuration.Конфигурация.SessionModule" id="5dd790c6-ec1b-430e-94dc-c2ccd1d0159c.7" configVersion="a77cfd0e55845d4fa1373420a54fbc6300000000"/>
-		<Metadata name="Document.Документ" id="39394f4c-086b-42e5-bd0f-ae18c49b611c" configVersion="d66d52322f42a644be44f1ca2764780b00000000">
+		<Metadata name="Document.Документ" id="39394f4c-086b-42e5-bd0f-ae18c49b611c" configVersion="41beab119d79c3428f580f7dde63dbc000000000">
 			<Metadata name="Document.Документ.Attribute.Содержание" id="08cbd370-ad98-4719-ba03-6536e666c362"/>
 			<Metadata name="Document.Документ.Attribute.ВидДокумента" id="4c6a7981-0ce5-4093-be8c-eac53c0c1d97"/>
 			<Metadata name="Document.Документ.Attribute.Автор" id="8b29297a-ffd8-4fd9-9db2-17d660ed9ffe"/>
+			<Metadata name="Document.Документ.Attribute.Дескриптор" id="de7b527a-f2c4-4d64-a744-895352207ebc"/>
+		</Metadata>
+		<Metadata name="InformationRegister.ПраваПоДескрипторам" id="43670522-05a5-4abf-89b4-bb1ad15a70fc" configVersion="3268d11a7a92f34ebcbf515f6d5e293b00000000">
+			<Metadata name="InformationRegister.ПраваПоДескрипторам.Dimension.Дескриптор" id="1840970c-553d-4cd5-a2be-b8d0c7c3668b"/>
+			<Metadata name="InformationRegister.ПраваПоДескрипторам.Resource.Изменение" id="c5f84c8a-35a1-441d-be4f-2fd49ef43465"/>
+			<Metadata name="InformationRegister.ПраваПоДескрипторам.Dimension.Пользователь" id="fd555e74-bcc1-4ec4-9718-9eb3bd11d7ae"/>
 		</Metadata>
 		<Metadata name="Language.Русский" id="4586e0d5-2ad8-485e-94f7-36ba56cc0280" configVersion="12f7e817ecbbed4393e9347301c7bfb800000000"/>
 		<Metadata name="Role.ПолныеПрава" id="52dba4cf-d51e-4842-a9f1-6bcd56a4e424" configVersion="b75fa468499bf246889264cc0b149c6400000000"/>
 		<Metadata name="Role.ПолныеПрава.Rights" id="52dba4cf-d51e-4842-a9f1-6bcd56a4e424.0" configVersion="b1351d15980e764f9893b9994d7b253c00000000"/>
-		<Metadata name="Role.Пользователь" id="68696914-e17e-41d4-bea7-53fb83b05f56" configVersion="d54b16106235824b957c5af7a748107500000000"/>
-		<Metadata name="Role.Пользователь.Rights" id="68696914-e17e-41d4-bea7-53fb83b05f56.0" configVersion="3ee4bc12f589cc4da9bb6cd37c5c539000000000"/>
+		<Metadata name="Role.Пользователь" id="68696914-e17e-41d4-bea7-53fb83b05f56" configVersion="0e61db435ee31242bcd336233816e78200000000"/>
+		<Metadata name="Role.Пользователь.Rights" id="68696914-e17e-41d4-bea7-53fb83b05f56.0" configVersion="a4f48cb79e709048903663538702a68b00000000"/>
 		<Metadata name="SessionParameter.ТекущийПользователь" id="6fbde7ed-2748-48df-b8a5-9dbb836b987c" configVersion="2063eeedbe9c6b4a984879e7f2ae39e400000000"/>
-		<Metadata name="Subsystem.Документы" id="20c82ef7-f4fc-4740-ab70-1aec61a0185a" configVersion="8bbad3437c95584181b3b8665897e0ee00000000"/>
+		<Metadata name="Subsystem.Документы" id="20c82ef7-f4fc-4740-ab70-1aec61a0185a" configVersion="1038808ee319bc4fbf1c14d40796c61600000000"/>
 		<Metadata name="Subsystem.Документы.CommandInterface" id="20c82ef7-f4fc-4740-ab70-1aec61a0185a.1" configVersion="ec915d5514ea3b4dad2906dce6df6e9200000000"/>
 	</ConfigVersions>
 </ConfigDumpInfo>

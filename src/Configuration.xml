@@ -251,7 +251,9 @@
 			<Role>Пользователь</Role>
 			<Catalog>Пользователи</Catalog>
 			<Catalog>ВидыДокументов</Catalog>
+			<Catalog>ДескрипторыДоступа</Catalog>
 			<Document>Документ</Document>
+			<InformationRegister>ПраваПоДескрипторам</InformationRegister>
 		</ChildObjects>
 	</Configuration>
 </MetaDataObject>

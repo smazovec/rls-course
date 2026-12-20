@@ -18,10 +18,20 @@
 		</right>
 	</object>
 	<object>
+		<name>Catalog.ДескрипторыДоступа</name>
+		<right>
+			<name>Read</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
 		<name>Document.Документ</name>
 		<right>
 			<name>Read</name>
 			<value>true</value>
+			<restrictionByCondition>
+				<condition>#ПоДескриптору("")</condition>
+			</restrictionByCondition>
 		</right>
 		<right>
 			<name>Insert</name>
@@ -30,6 +40,9 @@
 		<right>
 			<name>Update</name>
 			<value>true</value>
+			<restrictionByCondition>
+				<condition>#ПоДескриптору("Изменение")</condition>
+			</restrictionByCondition>
 		</right>
 		<right>
 			<name>View</name>
@@ -101,4 +114,16 @@
 			<value>true</value>
 		</right>
 	</object>
+	<restrictionTemplate>
+		<name>ПоДескриптору</name>
+		<condition>ТекущаяТаблица ИЗ #ТекущаяТаблица КАК ТекущаяТаблица
+ГДЕ ИСТИНА В (
+	ВЫБРАТЬ ПЕРВЫЕ 1 ИСТИНА
+	ИЗ РегистрСведений.ПраваПоДескрипторам КАК Права
+	ГДЕ Права.Дескриптор = ТекущаяТаблица.Дескриптор
+		И Права.Пользователь = &amp;ТекущийПользователь
+		#Если "#Параметр(1)" = "Изменение" #Тогда
+			И Права.Изменение
+		#КонецЕсли)</condition>
+	</restrictionTemplate>
 </Rights>
